@@ -1,0 +1,16 @@
+# Copia'l com a terraform.tfvars (no es puja: és al .gitignore).
+regio  = "us-east-1"
+prefix = "asix2-dg"
+
+servidors_linux = {
+  ubu01  = { familia = "ubuntu" }
+  alma01 = { familia = "almalinux" }
+}
+
+crea_windows = false
+crea_secret  = false
+
+# Només si vols SSH directe (per defecte s'entra amb Session Manager):
+# acces_ssh = true
+# ip_admin  = "203.0.113.7/32"
+# claus_ssh = ["ssh-ed25519 AAAA... alumne@portatil"]

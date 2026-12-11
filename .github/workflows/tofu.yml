@@ -1,0 +1,79 @@
+name: Comprova els exemples d'OpenTofu
+
+on:
+  push:
+    branches: [main]
+    paths: ["exemples/**", ".github/workflows/tofu.yml"]
+  pull_request:
+    paths: ["exemples/**", ".github/workflows/tofu.yml"]
+  workflow_dispatch:
+
+permissions: {}
+
+env:
+  TOFU_VERSION: "1.13.11"
+
+jobs:
+  format-i-proves:
+    name: Format i proves del mòdul
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: opentofu/setup-opentofu@a1320f892987e89d278cc92dc5adc984fb93aca4 # v2.0.2
+        with:
+          tofu_version: ${{ env.TOFU_VERSION }}
+          tofu_wrapper: false
+
+      - name: Format (tofu fmt)
+        run: tofu fmt -check -recursive -diff exemples
+
+      - name: Proves del mòdul cloud-init-segur (tofu test)
+        working-directory: exemples/moduls/cloud-init-segur
+        run: |
+          tofu init -input=false
+          tofu test
+
+  validacio:
+    name: Valida ${{ matrix.dir }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        dir:
+          - 01-hola-tofu
+          - 02-variables
+          - 03-estat-xifrat
+          - 04-moduls
+          - 05-secrets
+          - 10-aws-academy/00-estat-remot
+          - 10-aws-academy/01-infra
+          - 11-proxmox
+          - 12-virtualbox
+          - 20-annex-docker
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: opentofu/setup-opentofu@a1320f892987e89d278cc92dc5adc984fb93aca4 # v2.0.2
+        with:
+          tofu_version: ${{ env.TOFU_VERSION }}
+          tofu_wrapper: false
+
+      # -backend=false: no es connecta a cap backend ni necessita credencials.
+      - name: tofu validate
+        working-directory: exemples/${{ matrix.dir }}
+        env:
+          TF_VAR_frase_estat: "frase-nomes-per-validar-1234"
+        run: |
+          tofu init -input=false -backend=false
+          tofu validate

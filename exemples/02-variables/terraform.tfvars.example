@@ -1,0 +1,25 @@
+# Copia aquest fitxer com a terraform.tfvars (que NO es puja al repositori: és al .gitignore).
+entorn = "lab"
+domini = "empresa.lab"
+
+servidors = {
+  dc01 = {
+    so      = "windows-2025"
+    ip      = "10.10.10.10"
+    rol     = "controlador-domini"
+    memoria = 4096
+  }
+  alma01 = {
+    so  = "almalinux-10"
+    ip  = "10.10.10.21"
+    rol = "fitxers"
+  }
+  ubu01 = {
+    so  = "ubuntu-26.04"
+    ip  = "10.10.10.22"
+    rol = "web"
+  }
+}
+
+# La contrasenya NO va aquí: passa-la per variable d'entorn
+#   export TF_VAR_contrasenya_inicial='...'

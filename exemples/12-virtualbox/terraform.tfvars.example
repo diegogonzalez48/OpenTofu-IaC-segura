@@ -1,0 +1,15 @@
+claus_ssh = ["ssh-ed25519 AAAA... alumne@portatil"]
+
+# Copia la suma de cada fitxer oficial:
+#   Ubuntu:    https://cloud-images.ubuntu.com/resolute/current/SHA256SUMS
+#   AlmaLinux: https://repo.almalinux.org/almalinux/10/cloud/x86_64/images/CHECKSUM
+imatges = {
+  ubuntu = {
+    url    = "https://cloud-images.ubuntu.com/resolute/current/resolute-server-cloudimg-amd64.img"
+    sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
+  }
+  almalinux = {
+    url    = "https://repo.almalinux.org/almalinux/10/cloud/x86_64/images/AlmaLinux-10-GenericCloud-latest.x86_64.qcow2"
+    sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
+  }
+}

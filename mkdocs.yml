@@ -1,0 +1,85 @@
+site_name: OpenTofu segur
+site_description: Aprèn infraestructura com a codi amb OpenTofu, pas a pas i amb seguretat, sobre AWS Academy, Proxmox VE i VirtualBox (Ubuntu 26.04 LTS, AlmaLinux 10 i Windows)
+site_author: Diego González
+site_url: https://diegogonzalez48.github.io/OpenTofu-IaC-segura/
+repo_url: https://github.com/diegogonzalez48/OpenTofu-IaC-segura
+repo_name: OpenTofu-IaC-segura
+edit_uri: edit/main/docs/
+docs_dir: docs
+theme:
+  name: material
+  language: ca
+  # Fonts del sistema: el navegador no contacta amb Google Fonts.
+  font: false
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Mode fosc
+    - scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Mode clar
+nav:
+  - Inici: index.md
+  - Laboratori i versions: laboratori.md
+  - "1 · Fonaments":
+      - "1.1 · Què és la IaC i OpenTofu": 01-iac.md
+      - "1.2 · Instal·lació verificada": 02-installacio.md
+      - "1.3 · El primer projecte": 03-primer-projecte.md
+      - "1.4 · Variables, locals i sortides": 04-variables.md
+      - "1.5 · L'estat i el seu xifratge": 05-estat.md
+      - "1.6 · Mòduls, count i for_each": 06-moduls.md
+  - "2 · Seguretat":
+      - "2.1 · Secrets fora del codi i de l'estat": 07-secrets.md
+      - "2.2 · Cadena de subministrament": 08-cadena.md
+      - "2.3 · Anàlisi estàtica i proves": 09-analisi-proves.md
+      - "2.4 · Flux de treball i CI/CD": 10-cicd.md
+  - "3 · Integracions":
+      - "3.1 · AWS Academy (Learner Lab)": 11-aws-academy.md
+      - "3.2 · Proxmox VE": 12-proxmox.md
+      - "3.3 · VirtualBox": 13-virtualbox.md
+  - Annexos:
+      - "A · Altres proveïdors": annex-a-proveidors.md
+      - "B · OpenTofu i Terraform": annex-b-terraform.md
+      - "C · Xuleta de comandes": annex-c-xuleta.md
+      - "D · Errors freqüents": annex-d-errors.md
+      - "E · Glossari": annex-e-glossari.md
+  - Bibliografia oficial: bibliografia.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - def_list
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.snippets:
+      # Els blocs de codi de les pàgines es llegeixen dels exemples reals del repositori.
+      base_path: [exemples]
+      check_paths: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true

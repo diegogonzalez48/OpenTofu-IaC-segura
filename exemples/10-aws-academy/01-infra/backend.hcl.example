@@ -1,0 +1,6 @@
+# Copia'l com a backend.hcl (no cal pujar-lo: no té secrets, però depèn del teu compte).
+bucket       = "asix2-tofu-estat-123456789012"
+key          = "01-infra/terraform.tfstate"
+region       = "us-east-1"
+encrypt      = true
+use_lockfile = true

@@ -1,0 +1,30 @@
+# Web
+site/
+.venv/
+__pycache__/
+.cache/
+
+# OpenTofu: MAI pujar estat, plans, variables reals ni carpetes de proveïdors
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!*.tfvars.example
+backend.hcl
+crash.log
+crash.*.log
+.terraform.tfstate.lock.info
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Fitxers generats pels exemples
+exemples/**/sortida/
+
+# Claus i secrets
+*.pem
+*.key
+id_ed25519*
+.env

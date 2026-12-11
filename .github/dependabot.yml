@@ -1,0 +1,57 @@
+# Dependabot obre pull requests quan surten versions noves de Zensical, de l'eina d'auditoria o de les actions.
+# Les alertes de seguretat de Dependabot (Settings → Advanced Security) avisen a més de qualsevol vulnerabilitat nova.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
+
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 7
+    groups:
+      web:
+        patterns: ["*"]
+
+  - package-ecosystem: pip
+    directory: /.github/audit
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 7
+    groups:
+      auditoria:
+        patterns: ["*"]
+
+  # Proveïdors i versions d'OpenTofu dels exemples (Dependabot entén el format HCL de Terraform).
+  - package-ecosystem: terraform
+    directories:
+      - /exemples/01-hola-tofu
+      - /exemples/02-variables
+      - /exemples/03-estat-xifrat
+      - /exemples/04-moduls
+      - /exemples/05-secrets
+      - /exemples/10-aws-academy/00-estat-remot
+      - /exemples/10-aws-academy/01-infra
+      - /exemples/11-proxmox
+      - /exemples/12-virtualbox
+      - /exemples/20-annex-docker
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      proveidors:
+        patterns: ["*"]

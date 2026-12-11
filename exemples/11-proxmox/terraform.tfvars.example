@@ -1,0 +1,14 @@
+pve_endpoint = "https://192.168.150.10:8006/"
+node         = "pve01"
+
+claus_ssh = ["ssh-ed25519 AAAA... alumne@portatil"]
+
+# Recomanat: copia la suma sha256 de cada imatge del fitxer oficial (SHA256SUMS / CHECKSUM)
+# imatges = {
+#   ubuntu = {
+#     url    = "https://cloud-images.ubuntu.com/resolute/current/resolute-server-cloudimg-amd64.img"
+#     fitxer = "resolute-server-cloudimg-amd64.qcow2"
+#     sha256 = "…"
+#   }
+#   almalinux = { … }
+# }
