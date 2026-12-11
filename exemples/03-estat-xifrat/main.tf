@@ -62,5 +62,6 @@ resource "random_password" "bd" {
 }
 
 output "longitud" {
-  value = length(random_password.bd.result)
+  description = "Només la longitud: no revela la contrasenya, per això es pot treure la marca de sensible."
+  value       = nonsensitive(length(random_password.bd.result))
 }

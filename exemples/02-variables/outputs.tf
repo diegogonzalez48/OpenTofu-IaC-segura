@@ -14,5 +14,7 @@ output "etiquetes" {
 
 output "te_contrasenya" {
   description = "Mostra SI hi ha contrasenya, mai quina és."
-  value       = var.contrasenya_inicial != null
+  # Comparar un valor sensible dona un resultat sensible. Aquí és segur treure la marca
+  # perquè només revela si existeix (true/false), no el contingut. Pensa-ho sempre abans de fer-ho.
+  value = nonsensitive(var.contrasenya_inicial != null)
 }
