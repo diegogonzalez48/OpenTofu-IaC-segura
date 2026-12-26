@@ -63,5 +63,5 @@ Per a alumnat d'ASIX (perfil ciberseguretat) i per a qualsevol persona que sàpi
 conegui una mica de xarxes. No cal saber programar: HCL s'assembla més a omplir un formulari que a programar.
 
 !!! note "Llicència i autoria"
-    Material docent de Diego González (curs 2026-27). Les marques citades són dels seus propietaris.
+    Material docent de Diego González (curs 2026-27), amb llicència [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca). Les marques citades són dels seus propietaris.
     OpenTofu és un projecte de la Linux Foundation; Terraform és una marca d'HashiCorp.

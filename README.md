@@ -76,3 +76,5 @@ pip-compile --generate-hashes --strip-extras --allow-unsafe -o .github/audit/req
 ## Autoria
 
 Diego González · Institut · CFGS ASIX perfil ciberseguretat · 2026-27.
+
+Contingut: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ca).
