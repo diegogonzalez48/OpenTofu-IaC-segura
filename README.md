@@ -52,7 +52,7 @@ Mateixa plantilla que els webs de MP07, MP08, MP14, C037, C038, 0374, 0371 i 037
 | --- | --- | --- |
 | OpenTofu (exemples i CI) | 1.13.11 | pegats fins a l'agost de 2027 (es mantenen les 3 darreres menors) |
 | Proveïdors | `hashicorp/aws ~> 6.75`, `bpg/proxmox ~> 0.125.2`, `random ~> 3.7`, `local ~> 2.5`, `kreuzwerker/docker ~> 4.7` | Dependabot mensual |
-| Zensical (generador) | 0.1.5 (beta, MIT) | sense data; manté `mkdocs.yml` |
+| Zensical (generador) | 0.1.8 (beta, MIT) | sense data; manté `mkdocs.yml` |
 | Python (CI) | 3.14 | 31/10/2030 |
 | Runner de GitHub Actions | `ubuntu-26.04` | 29/05/2031 |
 | Actions (checkout, setup-python, setup-opentofu, pages) | fixades per SHA | Node 24: 30/04/2028 |
