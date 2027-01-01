@@ -50,16 +50,7 @@ no fa res. Aquesta propietat s'anomena **idempotència**.
 
 ## OpenTofu en una imatge
 
-```text
-          ┌──────────────── el teu equip ────────────────┐
-          │                                               │
- *.tf ───►│  tofu  ──►  proveïdor aws      ──► API d'AWS  │──►  EC2, VPC, S3…
- (codi)   │        ──►  proveïdor proxmox  ──► API de PVE │──►  màquines, discs…
-          │        ──►  proveïdor local    ──► disc local │──►  fitxers
-          │     ▲                                         │
-          │     └──── terraform.tfstate (què ha creat) ───┘
-          └───────────────────────────────────────────────┘
-```
+[![Els fitxers .tf, tofu, l'estat i els proveïdors d'AWS, Proxmox i local](assets/images/opentofu-peces.svg){ width="800" loading=lazy }](assets/images/opentofu-peces.svg)
 
 | Peça | Què és | Analogia |
 | --- | --- | --- |
@@ -72,10 +63,7 @@ no fa res. Aquesta propietat s'anomena **idempotència**.
 
 ## El cicle de treball
 
-```text
-  escriure *.tf ─► tofu init ─► tofu plan ─► (revisar!) ─► tofu apply ─► … ─► tofu destroy
-                   prepara      què farà?                   ho fa              ho desfà
-```
+[![Escriure, init, plan, revisar, apply i destroy, i els quatre símbols del pla](assets/images/cicle-opentofu.svg){ width="800" loading=lazy }](assets/images/cicle-opentofu.svg)
 
 | Ordre | Què fa | Toca la infraestructura? |
 | --- | --- | --- |

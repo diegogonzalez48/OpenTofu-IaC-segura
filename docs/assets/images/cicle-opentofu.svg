@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">Entre el pla i l&#x27;aplicació, una persona</title>
+<desc id="d">S&#x27;escriuen els fitxers, init prepara els proveïdors, plan diu què farà, algú ho revisa, apply ho fa i destroy ho desfà. Init i plan no creen res.</desc>
+<defs><marker id="f17313a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#17313a"/></marker><marker id="f48606a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#48606a"/></marker></defs>
+<rect x="1" y="1" width="798" height="368" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">Entre el pla i l&#x27;aplicació, una persona</text>
+<rect x="27.999999999999993" y="77.0" width="107.33333333333333" height="70" rx="9" fill="#e3eefa" stroke="#0b57a4" stroke-width="1.8"/>
+<text x="81.66666666666666" y="108.25" font-size="15" fill="#0b57a4" text-anchor="middle" font-weight="700">Escriure</text>
+<text x="81.66666666666666" y="127.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">*.tf</text>
+<rect x="155.33333333333334" y="77.0" width="107.33333333333333" height="70" rx="9" fill="#f1f5f6" stroke="#48606a" stroke-width="1.8"/>
+<text x="209.0" y="108.25" font-size="15" fill="#48606a" text-anchor="middle" font-weight="700">init</text>
+<text x="209.0" y="127.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">prepara</text>
+<polyline points="137.33333333333331,112 153.33333333333334,112" fill="none" stroke="#17313a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="282.66666666666663" y="77.0" width="107.33333333333333" height="70" rx="9" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.8"/>
+<text x="336.3333333333333" y="108.25" font-size="15" fill="#6a3d9a" text-anchor="middle" font-weight="700">plan</text>
+<text x="336.3333333333333" y="127.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">què farà?</text>
+<polyline points="264.6666666666667,112 280.66666666666663,112" fill="none" stroke="#17313a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="409.99999999999994" y="77.0" width="107.33333333333333" height="70" rx="9" fill="#fdeedd" stroke="#a34700" stroke-width="1.8"/>
+<text x="463.66666666666663" y="108.25" font-size="15" fill="#a34700" text-anchor="middle" font-weight="700">REVISAR</text>
+<text x="463.66666666666663" y="127.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">una persona</text>
+<polyline points="392.0,112 407.99999999999994,112" fill="none" stroke="#17313a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="537.3333333333334" y="77.0" width="107.33333333333333" height="70" rx="9" fill="#e0f2f0" stroke="#00695c" stroke-width="1.8"/>
+<text x="591.0" y="108.25" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700">apply</text>
+<text x="591.0" y="127.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">ho fa</text>
+<polyline points="519.3333333333333,112 535.3333333333334,112" fill="none" stroke="#17313a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<rect x="664.6666666666666" y="77.0" width="107.33333333333333" height="70" rx="9" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.8"/>
+<text x="718.3333333333333" y="108.25" font-size="15" fill="#b3261e" text-anchor="middle" font-weight="700">destroy</text>
+<text x="718.3333333333333" y="127.25" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">ho desfà</text>
+<polyline points="646.6666666666666,112 662.6666666666666,112" fill="none" stroke="#17313a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f17313a)"/>
+<polyline points="591.0,148 591.0,176 81.66666666666666,176 81.66666666666666,150" fill="none" stroke="#48606a" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4" marker-end="url(#f48606a)"/>
+<text x="330" y="194" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">canvies una línia i tornes a començar</text>
+<rect x="28" y="212" width="180" height="56" rx="8" fill="#e0f2f0" stroke="#00695c" stroke-width="1.7"/>
+<text x="118" y="236" font-size="15" fill="#00695c" text-anchor="middle" font-weight="700" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">+ crear</text>
+<text x="118" y="257" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">nou</text>
+<rect x="216" y="212" width="180" height="56" rx="8" fill="#fdeedd" stroke="#a34700" stroke-width="1.7"/>
+<text x="306" y="236" font-size="15" fill="#a34700" text-anchor="middle" font-weight="700" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">~ modificar</text>
+<text x="306" y="257" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">es canvia en marxa</text>
+<rect x="404" y="212" width="180" height="56" rx="8" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.7"/>
+<text x="494" y="236" font-size="15" fill="#b3261e" text-anchor="middle" font-weight="700" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">-/+ substituir</text>
+<text x="494" y="257" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">esborra i en fa un altre!</text>
+<rect x="592" y="212" width="180" height="56" rx="8" fill="#fbe9e7" stroke="#b3261e" stroke-width="1.7"/>
+<text x="682" y="236" font-size="15" fill="#b3261e" text-anchor="middle" font-weight="700" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">- destruir</text>
+<text x="682" y="257" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">desapareix</text>
+<rect x="28" y="284" width="744" height="62" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="308" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Busca «-/+» i «-» a cada pla: en una base de dades, substituir vol dir perdre-ho tot.</text>
+<text x="44" y="330" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Desa el pla amb -out i aplica aquell fitxer: així es fa exactament el que s&#x27;ha revisat.</text>
+</svg>
