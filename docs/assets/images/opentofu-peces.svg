@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d" font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">El plànol, l&#x27;industrial i l&#x27;inventari</title>
+<desc id="d">Els fitxers .tf descriuen el que es vol. Tofu ho compara amb l&#x27;estat, que diu què ha creat, i parla amb cada plataforma a través d&#x27;un proveïdor.</desc>
+<defs><marker id="f0b57a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b57a4"/></marker><marker id="f6a3d9a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6a3d9a"/></marker><marker id="fb3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b3261e"/></marker></defs>
+<rect x="1" y="1" width="798" height="428" rx="14" fill="#ffffff" stroke="#c3d0d4"/>
+<text x="28" y="40" font-size="21" font-weight="700" fill="#00695c">El plànol, l&#x27;industrial i l&#x27;inventari</text>
+<path d="M66 161h19l9 9v29h-28z" fill="#ffffff" stroke="#0b57a4" stroke-width="2"/><path d="M72 176h16m-16 7h16m-16 7h10" stroke="#0b57a4" stroke-width="2"/>
+<text x="80" y="222" font-size="15" fill="#0b57a4" text-anchor="middle" font-weight="700" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">*.tf</text>
+<text x="80" y="241" font-size="13" fill="#48606a" text-anchor="middle" font-weight="400">el que vols</text>
+<rect x="185.0" y="135.0" width="150" height="90" rx="9" fill="#00695c" stroke="#00695c" stroke-width="1.8"/>
+<text x="260" y="178.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="700" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">tofu</text>
+<text x="260" y="197.0" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="400">compara i decideix</text>
+<polyline points="110,180 181,180" fill="none" stroke="#0b57a4" stroke-width="3" stroke-linejoin="round" marker-end="url(#f0b57a4)"/>
+<path d="M195.0 281.0v42.0a65.0 8 0 0 0 130 0v-42.0" fill="#fbe9e7" stroke="#b3261e" stroke-width="2"/><ellipse cx="260" cy="281.0" rx="65.0" ry="8" fill="#ffffff" stroke="#b3261e" stroke-width="2"/>
+<text x="344" y="298" font-size="14" fill="#b3261e" text-anchor="start" font-weight="700" font-family="Consolas, 'DejaVu Sans Mono', Menlo, monospace">terraform.tfstate</text>
+<text x="344" y="317" font-size="13" fill="#48606a" text-anchor="start" font-weight="400">el que ja ha creat</text>
+<polyline points="260,228 260,270" fill="none" stroke="#b3261e" stroke-width="3" stroke-linejoin="round" marker-end="url(#fb3261e)" marker-start="url(#fb3261e)"/>
+<polyline points="338,154.8 416,96" fill="none" stroke="#6a3d9a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f6a3d9a)"/>
+<rect x="420" y="69" width="148" height="54" rx="8" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.7"/>
+<text x="494" y="92" font-size="14" fill="#6a3d9a" text-anchor="middle" font-weight="700">proveïdor aws</text>
+<text x="494" y="111" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">API d&#x27;AWS</text>
+<polyline points="570,96 606,96" fill="none" stroke="#6a3d9a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f6a3d9a)"/>
+<rect x="610" y="69" width="162" height="54" rx="8" fill="#f1f5f6" stroke="#48606a" stroke-width="1.7"/>
+<text x="691" y="101" font-size="14" fill="#17313a" text-anchor="middle" font-weight="600">EC2, VPC, S3</text>
+<polyline points="338,180.0 416,180" fill="none" stroke="#6a3d9a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f6a3d9a)"/>
+<rect x="420" y="153" width="148" height="54" rx="8" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.7"/>
+<text x="494" y="176" font-size="14" fill="#6a3d9a" text-anchor="middle" font-weight="700">proveïdor proxmox</text>
+<text x="494" y="195" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">API de PVE</text>
+<polyline points="570,180 606,180" fill="none" stroke="#6a3d9a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f6a3d9a)"/>
+<rect x="610" y="153" width="162" height="54" rx="8" fill="#f1f5f6" stroke="#48606a" stroke-width="1.7"/>
+<text x="691" y="185" font-size="14" fill="#17313a" text-anchor="middle" font-weight="600">màquines, discos</text>
+<polyline points="338,205 416,244" fill="none" stroke="#6a3d9a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f6a3d9a)"/>
+<rect x="420" y="223" width="148" height="54" rx="8" fill="#f0e8f8" stroke="#6a3d9a" stroke-width="1.7"/>
+<text x="494" y="246" font-size="14" fill="#6a3d9a" text-anchor="middle" font-weight="700">proveïdor local</text>
+<text x="494" y="265" font-size="13" fill="#17313a" text-anchor="middle" font-weight="400">disc</text>
+<polyline points="570,250 606,250" fill="none" stroke="#6a3d9a" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#f6a3d9a)"/>
+<rect x="610" y="223" width="162" height="54" rx="8" fill="#f1f5f6" stroke="#48606a" stroke-width="1.7"/>
+<text x="691" y="255" font-size="14" fill="#17313a" text-anchor="middle" font-weight="600">fitxers</text>
+<rect x="28" y="348" width="744" height="62" rx="8" fill="#f1f5f6" stroke="#c3d0d4" stroke-width="1.5"/>
+<text x="44" y="372" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">L&#x27;estat porta contrasenyes i adreces en clar: no va mai a Git, i val la pena xifrar-lo.</text>
+<text x="44" y="394" font-size="14" fill="#17313a" text-anchor="start" font-weight="400">Si l&#x27;estat es perd, tofu no sap què havia fet i ho voldria tornar a crear.</text>
+</svg>

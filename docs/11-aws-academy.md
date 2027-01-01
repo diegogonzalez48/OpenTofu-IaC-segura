@@ -64,18 +64,7 @@ l'accés públic**, **política que rebutja connexions sense TLS** i **noms úni
 
 ## Pas 3 · La infraestructura
 
-```text
-                         Internet
-                            │
-                     ┌──────┴──────┐  Internet Gateway
- VPC 10.60.0.0/16    │             │
-   ┌─────────────────┴─────────────┴──────────────────┐
-   │ subxarxa pública 10.60.1.0/24                     │
-   │   ubu01 (Ubuntu 26.04)   alma01 (AlmaLinux 10)   ws2025 (opcional)
-   │   SG: cap entrada · sortida 80/443                │
-   └───────────────────────────────────────────────────┘
-          ▲ administració: AWS Systems Manager (Session Manager / Fleet Manager)
-```
+[![Una VPC amb tres màquines, cap entrada oberta i sortida al 80 i al 443](assets/images/aws-infra.svg){ width="800" loading=lazy }](assets/images/aws-infra.svg)
 
 === "versions.tf"
 
